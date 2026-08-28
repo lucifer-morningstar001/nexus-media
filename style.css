@@ -1,0 +1,853 @@
+/* Custom Fonts & Base Reset */
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #4a5568;
+  -webkit-font-smoothing: antialiased;
+}
+/* ==========================================
+   PREMIUM HERO SECTION STYLES
+   ========================================== */
+
+.hero-section {
+  background-color: #fafafa;
+  min-height: 90vh;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+/* Background Grids & Glows */
+.bg-grid-pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(#e9ecef 1px, transparent 1px);
+  background-size: 24px 24px;
+  opacity: 0.6;
+  z-index: 0;
+}
+
+.ambient-glow {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.35;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.glow-1 {
+  top: -10%;
+  left: -10%;
+  background: radial-gradient(circle, rgba(220, 225, 235, 0.8) 0%, rgba(255, 255, 255, 0) 70%);
+}
+
+.glow-2 {
+  bottom: -10%;
+  right: -5%;
+  background: radial-gradient(circle, rgba(230, 235, 245, 0.8) 0%, rgba(255, 255, 255, 0) 70%);
+}
+
+/* Gradient Text Effect */
+.gradient-text {
+  background: linear-gradient(135deg, #0f172a 0%, #475569 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Badge Styling */
+.badge-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #10b981;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+}
+
+/* Stage & Custom Interactive Dashboard Box */
+.hero-stage {
+  position: relative;
+  max-width: 540px;
+}
+
+.dashboard-mockup {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+}
+
+.mockup-header {
+  background-color: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0.85rem 1.25rem;
+}
+
+.window-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot-red { background-color: #ef4444; }
+.dot-yellow { background-color: #f59e0b; }
+.dot-green { background-color: #10b981; }
+
+/* Floating Element Positioning & Hover Effects */
+.floating-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  z-index: 5;
+}
+
+.floating-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.12) !important;
+}
+
+.card-roi {
+  top: -20px;
+  right: -25px;
+}
+
+.card-revenue {
+  bottom: -20px;
+  left: -25px;
+}
+
+.card-live {
+  top: 40px;
+  left: -35px;
+}
+
+.card-users {
+  bottom: 25px;
+  right: -25px;
+}
+
+/* Avatar Negative Stacking */
+.ms-n2 {
+  margin-left: -0.6rem !important;
+}
+
+.avatar {
+  width: 30px;
+  height: 30px;
+  object-fit: cover;
+}
+
+/* Pulse Keyframes */
+.pulse-indicator {
+  width: 8px;
+  height: 8px;
+  background-color: #10b981;
+  border-radius: 50%;
+  position: relative;
+}
+
+.pulse-indicator::after {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: rgba(16, 185, 129, 0.4);
+  animation: pulse 1.8s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0% { transform: scale(0.8); opacity: 1; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+/* Micro-Utilities */
+.fs-8 { font-size: 0.75rem; }
+.fs-7 { font-size: 0.875rem; }
+.fw-extrabold {
+  font-weight: 800;
+}
+
+.fs-7 {
+  font-size: 0.825rem;
+}
+
+.fs-8 {
+  font-size: 0.725rem;
+}
+
+.ms-n2 {
+  margin-left: -0.5rem;
+}
+
+/* Navbar */
+.custom-navbar {
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.brand-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background: #0d6efd;
+  border-radius: 8px;
+}
+
+/* Hero Base Layout */
+.hero-section {
+  min-height: calc(100vh - 76px);
+  background-color: #ffffff;
+  padding: 4rem 0;
+}
+
+/* Ambient Background Objects & Grid */
+.bg-grid-pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(rgba(0, 0, 0, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.ambient-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.glow-1 {
+  width: 400px;
+  height: 400px;
+  background: rgba(13, 110, 253, 0.07);
+  top: -100px;
+  right: -50px;
+}
+
+.glow-2 {
+  width: 500px;
+  height: 500px;
+  background: rgba(108, 117, 125, 0.06);
+  bottom: -150px;
+  left: -100px;
+}
+
+/* Badge Indicator */
+.badge-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: #198754;
+  border-radius: 50%;
+}
+
+/* Hero Stage & Main Frame */
+.hero-stage {
+  max-width: 520px;
+  padding: 20px 0;
+}
+
+.hero-main-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+/* Precise Positioning for Floating Cards */
+.floating-card {
+  z-index: 3;
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.floating-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Position 1: ROI Card Top-Right */
+.card-roi {
+  top: -15px;
+  right: -25px;
+  min-width: 240px;
+}
+
+/* Position 2: Revenue Target Bottom-Left */
+.card-revenue {
+  bottom: 25px;
+  left: -35px;
+  min-width: 230px;
+}
+
+/* Position 3: Live Conversion Top-Left */
+.card-live {
+  top: 25px;
+  left: -20px;
+}
+
+/* Position 4: Active Users Bottom-Right */
+.card-users {
+  bottom: -15px;
+  right: -15px;
+}
+
+/* Avatar Stack */
+.avatar {
+  width: 28px;
+  height: 28px;
+  object-fit: cover;
+}
+
+/* Live Pulse Animation */
+.pulse-indicator {
+  width: 8px;
+  height: 8px;
+  background-color: #20c997;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 rgba(32, 201, 151, 0.7);
+  animation: pulse-green 1.8s infinite;
+}
+
+@keyframes pulse-green {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(32, 201, 151, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 8px rgba(32, 201, 151, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(32, 201, 151, 0);
+  }
+}
+
+/* Responsive adjustments for mobile screens */
+@media (max-width: 991.98px) {
+  .hero-section {
+    padding: 2rem 0;
+  }
+  
+  .hero-stage {
+    margin-top: 1rem;
+    max-width: 100%;
+  }
+  
+  /* Prevent overlapping off-screen on mobile viewports */
+  .card-roi,
+  .card-revenue,
+  .card-live,
+  .card-users {
+    position: relative !important;
+    top: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    right: auto !important;
+    margin: 10px auto 0 auto;
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   SERVICES SECTION STYLES
+   ========================================== */
+
+.services-section {
+  background-color: #ffffff;
+  position: relative;
+  z-index: 1;
+}
+
+/* Service Card Core */
+.service-card {
+  background-color: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 1rem;
+  padding: 2.25rem 2rem;
+  transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle Top Accent Line on Hover */
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #212529;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease;
+}
+
+.service-card:hover::before {
+  transform: scaleX(1);
+}
+
+/* Card Hover Elevation */
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.07) !important;
+  border-color: #dee2e6;
+}
+
+/* Icon Box Styling */
+.icon-box {
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  transition: all 0.35s ease;
+}
+
+.service-card:hover .icon-box {
+  background-color: #212529;
+  color: #ffffff !important;
+  border-color: #212529;
+  transform: scale(1.05);
+}
+
+/* Arrow Transition */
+.service-link {
+  color: #212529;
+  transition: color 0.3s ease;
+}
+
+.service-link i {
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover .service-link i {
+  transform: translateX(6px);
+}
+
+/* Stat Box Inside Featured Card */
+.stat-mini-box {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+}
+
+
+/* ==========================================
+   CASE STUDIES SECTION STYLES
+   ========================================== */
+
+.case-studies-section {
+  background-color: #f8f9fa;
+  border-top: 1px solid #e9ecef;
+  border-bottom: 1px solid #e9ecef;
+  position: relative;
+  z-index: 1;
+}
+
+/* Case Study Card */
+.case-card {
+  background-color: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.case-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.08) !important;
+  border-color: #dee2e6;
+}
+
+/* Image Container & Zoom Effect */
+.case-img-wrapper {
+  overflow: hidden;
+  position: relative;
+  background-color: #e9ecef;
+  max-height: 240px;
+}
+
+.case-img-wrapper img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.case-card:hover .case-img-wrapper img {
+  transform: scale(1.05);
+}
+
+/* Category Badge Overlay */
+.case-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  backdrop-filter: blur(8px);
+  z-index: 2;
+}
+
+/* Metric Highlight Box */
+.metric-box {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  padding: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.case-card:hover .metric-box {
+  border-color: #ced4da;
+}
+
+/* Interactive CTA Link */
+.case-link {
+  color: #212529;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.case-link i {
+  transition: transform 0.3s ease;
+}
+
+.case-card:hover .case-link i {
+  transform: translateX(6px);
+}
+
+
+
+
+
+
+
+
+/* ==========================================
+   PRICING SECTION STYLES
+   ========================================== */
+
+.pricing-section {
+  background-color: #ffffff;
+  position: relative;
+  z-index: 1;
+}
+
+/* Pricing Cards */
+.pricing-card {
+  background-color: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 1.25rem;
+  padding: 2.5rem 2rem;
+  transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+  position: relative;
+}
+
+.pricing-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Featured / Popular Tier Styling */
+.pricing-card.featured-tier {
+  border: 2px solid #212529 !important;
+  background-linear-gradient: (180deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+.featured-badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #212529;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 4px 16px;
+  border-radius: 50px;
+}
+
+/* Checklist Item Styles */
+.pricing-feature-list li {
+  font-size: 0.875rem;
+  color: #4a5568;
+  margin-bottom: 0.85rem;
+  display: flex;
+  align-items: center;
+}
+
+.pricing-feature-list li i {
+  width: 20px;
+}
+
+
+
+
+/* ==========================================
+   CONTACT & FOOTER SECTION STYLES
+   ========================================== */
+
+.contact-section {
+  background-color: #f8f9fa;
+  border-top: 1px solid #e9ecef;
+  position: relative;
+  z-index: 1;
+}
+
+/* Form Custom Styling */
+.custom-input {
+  border: 1px solid #dee2e6;
+  border-radius: 12px;
+  padding: 0.8rem 1.2rem;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+  border-color: #212529;
+  box-shadow: 0 0 0 4px rgba(33, 37, 41, 0.08);
+  outline: none;
+}
+
+/* Form Container Card */
+.contact-card {
+  background-color: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 1.5rem;
+}
+
+/* Footer Styling */
+.site-footer {
+  background-color: #ffffff;
+  border-top: 1px solid #e9ecef;
+}
+
+.footer-link {
+  color: #6c757d;
+  font-size: 0.875rem;
+  transition: color 0.3s ease;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #212529;
+}
+
+.social-icon-btn {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 50%;
+  color: #212529;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icon-btn:hover {
+  background-color: #212529;
+  color: #ffffff;
+  border-color: #212529;
+}
+
+
+/* ==========================================
+   TESTIMONIALS SECTION STYLES
+   ========================================== */
+
+.testimonials-section {
+  background-color: #ffffff;
+  position: relative;
+  z-index: 1;
+}
+
+/* Testimonial Card Base */
+.testimonial-card {
+  background-color: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 1.25rem;
+  padding: 3rem 2.5rem;
+  position: relative;
+  transition: border-color 0.3s ease;
+}
+
+.testimonial-card:hover {
+  border-color: #ced4da;
+}
+
+/* Quote Mark Icon Decorative */
+.quote-icon {
+  font-size: 2.5rem;
+  color: #e9ecef;
+}
+
+/* Custom Controls Styling */
+.carousel-control-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  color: #212529;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.carousel-control-btn:hover {
+  background-color: #212529;
+  color: #ffffff;
+  border-color: #212529;
+}
+
+/* Custom Indicators Styling */
+.testimonial-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #ced4da;
+  border: none;
+  margin: 0 4px;
+  transition: all 0.3s ease;
+}
+
+.testimonial-indicators .active {
+  background-color: #212529;
+  width: 24px;
+  border-radius: 12px;
+}
+
+
+
+
+
+/* ==========================================
+   EXTRA SECTIONS STYLES
+   ========================================== */
+
+/* Trust Logo Strip */
+.trust-logo-strip {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.client-logo {
+  filter: grayscale(100%);
+  opacity: 0.5;
+  transition: all 0.3s ease;
+  max-height: 28px;
+}
+
+.client-logo:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+/* ROI Calculator Card */
+.calculator-card {
+  background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+  border: 1px solid #e9ecef;
+  border-radius: 1.5rem;
+}
+
+.calc-display-box {
+  background-color: #212529;
+  color: #ffffff;
+  border-radius: 1.25rem;
+}
+
+/* Custom Range Input */
+.form-range::-webkit-slider-thumb {
+  background: #212529;
+}
+.form-range::-moz-range-thumb {
+  background: #212529;
+}
+
+/* FAQ Custom Accordion */
+.custom-accordion .accordion-item {
+  border: 1px solid #e9ecef;
+  border-radius: 12px !important;
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+.custom-accordion .accordion-button {
+  font-weight: 600;
+  color: #212529;
+  background-color: #ffffff;
+  box-shadow: none;
+  padding: 1.25rem 1.5rem;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+/* Blog Cards */
+.blog-card {
+  background-color: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  transition: all 0.35s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.08) !important;
+}
+
+.blog-img-wrapper {
+  max-height: 200px;
+  overflow: hidden;
+}
+
+.blog-img-wrapper img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.blog-card:hover .blog-img-wrapper img {
+  transform: scale(1.05);
+}
